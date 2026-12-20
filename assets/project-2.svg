@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-label="Hala Wa Sahla">
+<defs><linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131C36"/><stop offset="1" stop-color="#0E1730"/></linearGradient><linearGradient id="a1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6C8CFF"/><stop offset="1" stop-color="#4FD1C5"/></linearGradient></defs>
+<rect width="1000" height="204" rx="16" fill="url(#c1)" stroke="#7E93C6" stroke-opacity="0.22"/>
+<rect x="0" y="24" width="5" height="156" rx="2.5" fill="url(#a1)"/>
+<text x="34" y="50" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="700" fill="#F1F5FF">Hala Wa Sahla</text>
+<text x="34" y="75" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#8FA3C8">Domestic-worker contract platform</text>
+<text x="34" y="104" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#C9D6EE">Bilingual contract renewal with a multi-step wizard: document validation, signature capture, pricing and review,</text>
+<text x="34" y="127" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#C9D6EE">order tracking, payment initiation and PDF export.</text>
+<text x="34" y="174" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" letter-spacing="0.6" fill="#4FD1C5" fill-opacity="0.95">Next.js 16 · React 19 · TypeScript · TanStack Query</text>
+</svg>

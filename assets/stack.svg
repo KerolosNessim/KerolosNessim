@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="256" viewBox="0 0 1000 256" role="img" aria-label="Technical stack">
+<defs><linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2A4E"/><stop offset="1" stop-color="#131D38"/></linearGradient></defs>
+<rect width="1000" height="256" rx="16" fill="#111A33" stroke="#7E93C6" stroke-opacity="0.20"/>
+<text x="28" y="44" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8FA3C8">FRONTEND</text>
+<rect x="208" y="25" width="87" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="251" y="45" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">React 19</text>
+<rect x="305" y="25" width="178" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="394" y="45" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Next.js (App Router)</text>
+<rect x="493" y="25" width="102" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="544" y="45" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">TypeScript</text>
+<rect x="605" y="25" width="140" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="675" y="45" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">JavaScript ES6+</text>
+<rect x="755" y="25" width="117" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="813" y="45" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Tailwind CSS</text>
+<text x="28" y="106" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8FA3C8">STATE &amp; DATA</text>
+<rect x="208" y="87" width="132" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="274" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">TanStack Query</text>
+<rect x="350" y="87" width="79" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="390" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Zustand</text>
+<rect x="440" y="87" width="125" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="502" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Redux Toolkit</text>
+<rect x="574" y="87" width="140" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="644" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">React Hook Form</text>
+<rect x="724" y="87" width="49" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="749" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Zod</text>
+<rect x="783" y="87" width="94" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="830" y="107" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">REST APIs</text>
+<text x="28" y="168" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8FA3C8">BACKEND &amp; DATA</text>
+<rect x="208" y="149" width="79" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="248" y="169" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Node.js</text>
+<rect x="297" y="149" width="79" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="337" y="169" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Express</text>
+<rect x="386" y="149" width="79" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="426" y="169" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">MongoDB</text>
+<rect x="476" y="149" width="87" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="519" y="169" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Mongoose</text>
+<rect x="572" y="149" width="49" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="597" y="169" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">SQL</text>
+<text x="28" y="230" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8FA3C8">TESTING &amp; TOOLING</text>
+<rect x="208" y="211" width="56" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="236" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Jest</text>
+<rect x="274" y="211" width="102" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="325" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Playwright</text>
+<rect x="386" y="211" width="49" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="411" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Git</text>
+<rect x="445" y="211" width="72" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="481" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">GitHub</text>
+<rect x="527" y="211" width="125" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="589" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Figma to code</text>
+<rect x="662" y="211" width="117" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="720" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">Firebase FCM</text>
+<rect x="789" y="211" width="94" height="30" rx="15" fill="url(#chip)" stroke="#7E93C6" stroke-opacity="0.28"/>
+<text x="836" y="231" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#DCE6FA">VPS &amp; DNS</text>
+</svg>

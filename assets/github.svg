@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="212" viewBox="0 0 1000 212" role="img" aria-label="GitHub snapshot: 61 public repositories">
+<defs><linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131C36"/><stop offset="1" stop-color="#0E1730"/></linearGradient></defs>
+<rect width="1000" height="212" rx="16" fill="url(#gbg)" stroke="#7E93C6" stroke-opacity="0.22"/>
+<text x="34" y="48" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#F1F5FF">On GitHub</text>
+<text x="34" y="72" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8FA3C8">@KerolosNessim · snapshot, December 2026</text>
+<rect x="34" y="90" width="300" height="48" rx="10" fill="#16223F" fill-opacity="0.85" stroke="#7E93C6" stroke-opacity="0.18"/>
+<text x="52" y="122" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#6C8CFF">61</text>
+<text x="89" y="121" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#C9D6EE">public repositories</text>
+<rect x="352" y="90" width="300" height="48" rx="10" fill="#16223F" fill-opacity="0.85" stroke="#7E93C6" stroke-opacity="0.18"/>
+<text x="370" y="122" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#6C8CFF">46</text>
+<text x="407" y="121" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#C9D6EE">TypeScript &amp; JavaScript</text>
+<rect x="670" y="90" width="300" height="48" rx="10" fill="#16223F" fill-opacity="0.85" stroke="#7E93C6" stroke-opacity="0.18"/>
+<text x="688" y="122" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#6C8CFF">2024</text>
+<text x="752" y="121" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#C9D6EE">joined GitHub</text>
+<rect x="34.0" y="162" width="397.2" height="10" rx="5" fill="#3178C6"/>
+<rect x="431.2" y="162" width="305.6" height="10" rx="5" fill="#F1E05A"/>
+<rect x="736.8" y="162" width="152.8" height="10" rx="5" fill="#E34C26"/>
+<rect x="889.6" y="162" width="30.6" height="10" rx="5" fill="#563D7C"/>
+<rect x="920.2" y="162" width="15.3" height="10" rx="5" fill="#3572A5"/>
+<rect x="935.4" y="162" width="30.6" height="10" rx="5" fill="#8FA3C8"/>
+<circle cx="39" cy="192" r="5" fill="#3178C6"/>
+<text x="50" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">TypeScript 43%</text>
+<circle cx="187.0" cy="192" r="5" fill="#F1E05A"/>
+<text x="198.0" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">JavaScript 33%</text>
+<circle cx="335.0" cy="192" r="5" fill="#E34C26"/>
+<text x="346.0" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">HTML 16%</text>
+<circle cx="438.6" cy="192" r="5" fill="#563D7C"/>
+<text x="449.6" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">CSS 3%</text>
+<circle cx="534.8000000000001" cy="192" r="5" fill="#3572A5"/>
+<text x="545.8000000000001" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">Python 2%</text>
+<circle cx="653.2" cy="192" r="5" fill="#8FA3C8"/>
+<text x="664.2" y="196" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8FA3C8">Other 3%</text>
+</svg>
