@@ -3,12 +3,26 @@
 
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=Building+digital+experiences.;Turning+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation.)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B1020?style=for-the-badge&logo=vercel)](https://kerolos-nessim.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kerolosnessim)
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail)](mailto:keronessim9@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/KerolosNessim)
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=KerolosNessim&style=flat-square&color=06B6D4&label=PROFILE+VIEWS)
+<a href="https://kerolos-nessim.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-0B1020?style=for-the-badge&logo=vercel" />
+</a>
+<a href="https://linkedin.com/in/kerolosnessim">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:keronessim9@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+<a href="https://github.com/KerolosNessim">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=KerolosNessim&style=flat-square&color=06B6D4&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
