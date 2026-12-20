@@ -1,7 +1,7 @@
+<div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:06B6D4&height=230&section=header&text=Kerolos%20Nessim&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16)
-<div>
-  
+
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=Building+digital+experiences.;Turning+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation.)
 </div>
 
@@ -114,6 +114,8 @@ An educational experience designed to organize courses, educational content, and
 
 A platform focused on domestic-worker contracts and related digital workflows.
 
+`React` `REST APIs`
+
 ---
 
 ### 04 — SEA TOURISM
@@ -123,6 +125,8 @@ A platform focused on domestic-worker contracts and related digital workflows.
 **Travel & Booking Platform**
 
 A travel platform combining hotel reservations and visa booking services.
+
+`React` `REST APIs`
 
 [Explore Project →](https://seatourism.sa)
 
@@ -147,13 +151,16 @@ Mansoura University · 2020–2025
 
 # 📊 05. GITHUB ANALYTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KerolosNessim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KerolosNessim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KerolosNessim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KerolosNessim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=KerolosNessim&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=KerolosNessim&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KerolosNessim&theme=tokyo-night&hide_border=true&area=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KerolosNessim&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+
+</div>
 
 ---
 
@@ -171,7 +178,7 @@ Building learning experiences, explaining complex concepts, and helping aspiring
 
 # 🤝 07. LET'S CONNECT
 
-I'm always interested in interesting products, challenging projects, and meaningful collaborations.
+I'm always open to interesting products, challenging projects, and meaningful collaborations.
 
 [![Email](https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail)](mailto:keronessim9@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kerolosnessim)
