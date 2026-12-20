@@ -1,7 +1,9 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:06B6D4&height=230&section=header&text=Kerolos%20Nessim&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16)
-
+<div>
+  
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=Building+digital+experiences.;Turning+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation.)
+</div>
 
 <div align="center">
 
