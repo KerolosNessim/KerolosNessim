@@ -1,33 +1,24 @@
 
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:06B6D4&height=230&section=header&text=Kerolos%20Nessim&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16)
 
-\<div align="center">
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=Building+digital+experiences.;Turning+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation.)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=Building+digital+experiences+that+matter.;Turning+Figma+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation+of+developers](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=750\&height=55\&lines=Building+digital+experiences+that+matter.;Turning+Figma+designs+into+real+products.;React+%26+Next.js+Developer.;Teaching+the+next+generation+of+developers)." alt="Typing SVG" />
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B1020?style=for-the-badge&logo=vercel)](https://kerolos-nessim.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kerolosnessim)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail)](mailto:keronessim9@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/KerolosNessim)
 
-\<br/>
-
-
-
-\
-
-
-\<img src="[https://komarev.com/ghpvc/?username=KerolosNessim&style=flat-square&color=06B6D4&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=KerolosNessim\&style=flat-square\&color=06B6D4\&label=PROFILE+VIEWS)" alt="Profile views"/>
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=KerolosNessim&style=flat-square&color=06B6D4&label=PROFILE+VIEWS)
 
 ---
 
-\<h2 align="center">✦ WHO AM I?\</h2>
-
-\<div align="center">
+# ✦ 01. WHO AM I?
 
 ### Hey, I'm Kerolos 👋
 
-**Frontend Engineer | Full-Stack Developer | React Instructor**
+**Frontend Engineer · Full-Stack Developer · React Instructor**
 
-Cairo, Egypt 🇪🇬
-
-\</div>
+📍 Cairo, Egypt 🇪🇬
 
 I'm a developer passionate about turning ideas into polished, scalable digital products.
 
@@ -49,73 +40,61 @@ const kerolos = {
 
 ---
 
-\<h2 align="center">⚡ TECH ARSENAL\</h2>
-
-\<div align="center">
+# ⚡ 02. TECH ARSENAL
 
 ### Frontend Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass\&theme=dark)" />
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&theme=dark)
 
-### State Management & Data
+### State Management & Backend
 
-\<img src="[https://skillicons.dev/icons?i=redux,nodejs,express,mongodb,mysql,postgres&theme=dark](https://skillicons.dev/icons?i=redux,nodejs,express,mongodb,mysql,postgres\&theme=dark)" />
+![Backend](https://skillicons.dev/icons?i=redux,nodejs,express,mongodb,mysql,postgres&theme=dark)
 
 ### Tools & Testing
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,jest,docker,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,jest,docker,postman\&theme=dark)" />
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,jest,docker,postman&theme=dark)
 
-\<br/>
-
-**Also working with**
+**Also working with:**
 
 TanStack Query · Zustand · Shadcn UI · React Hook Form · Zod · Playwright · REST APIs
 
-\</div>
-
 ---
 
-\<h2 align="center">🚀 SELECTED PROJECTS\</h2>
-
-\<div align="center">
+# 🚀 03. SELECTED PROJECTS
 
 ### 01 — ME-PHARMACIES
 
-\<a href="[https://mepharmacies.com](https://mepharmacies.com)">
-\<img src="assets/project-1.svg" width="95%" alt="ME-Pharmacies Dashboard"/>
-\</a>
+[![ME Pharmacies](assets/project-1.svg)](https://mepharmacies.com)
 
-**A complete pharmacy operations ecosystem.**
+**Pharmacy Operations Ecosystem**
 
-Multi-role management dashboard with inventory, transfers, cash operations, delivery, staff management, tasks, and real-time communication.
+A multi-role management dashboard with inventory, transfers, cash operations, delivery, staff management, tasks, and real-time communication.
 
 `Next.js` `Tailwind CSS` `TanStack Query` `Zustand` `Laravel Echo` `Pusher`
 
-[Explore Project ↗](https://mepharmacies.com)
+[Explore Project →](https://mepharmacies.com)
 
 ---
 
 ### 02 — NADA SALMA COURSES
 
-\<a href="[https://drnadasalma.com](https://drnadasalma.com)">
-\<img src="assets/project-3.svg" width="95%" alt="Nada Salma E-learning"/>
-\</a>
+[![Nada Salma](assets/project-3.svg)](https://drnadasalma.com)
 
-**An educational experience built for learners.**
+**E-learning Platform**
 
-An e-learning platform designed to organize courses, educational content, and trainee journeys.
+An educational experience designed to organize courses, educational content, and trainee journeys.
 
 `Next.js` `React` `REST APIs`
 
-[Explore Project ↗](https://drnadasalma.com)
+[Explore Project →](https://drnadasalma.com)
 
 ---
 
 ### 03 — HALA WA SAHLA
 
-\<img src="assets/project-2.svg" width="95%" alt="Hala Wa Sahla Contract Platform"/>
+![Hala Wa Sahla](assets/project-2.svg)
 
-**Digital contracts, simplified.**
+**Digital Contracts Platform**
 
 A platform focused on domestic-worker contracts and related digital workflows.
 
@@ -123,30 +102,24 @@ A platform focused on domestic-worker contracts and related digital workflows.
 
 ### 04 — SEA TOURISM
 
-\<a href="[https://seatourism.sa](https://seatourism.sa)"> \<img src="assets/project-4.svg" width="95%" alt="Sea Tourism Booking Platform"/> \</a>
+[![Sea Tourism](assets/project-4.svg)](https://seatourism.sa)
 
-**Travel and booking made easier.**
+**Travel & Booking Platform**
 
 A travel platform combining hotel reservations and visa booking services.
 
-[Explore Project ↗](https://seatourism.sa)
-
-\</div>
+[Explore Project →](https://seatourism.sa)
 
 ---
 
-\<h2 align="center">💼 EXPERIENCE TIMELINE\</h2>
+# 💼 04. EXPERIENCE
 
-\<div align="center">
-
-| Period         | Position                      | Company       |
-| :------------- | :---------------------------- | :------------ |
-| 2026 – Present | Frontend Instructor           | AMIT Learning |
-| 2025 – 2026    | Frontend Developer            | Subcode       |
-| 2024 – 2025    | Frontend Developer            | SERV5         |
-| 2024 – 2025    | Part-time Frontend Instructor | TSD           |
-
-\</div>
+| Period | Position | Company |
+|:---|:---|:---|
+| Jul 2026 – Present | Frontend Instructor | AMIT Learning |
+| Jun 2025 – Jun 2026 | Frontend Developer | Subcode |
+| Aug 2024 – Aug 2025 | Frontend Developer | SERV5 |
+| Mar 2024 – Nov 2025 | Part-time Frontend Instructor | TSD |
 
 ### 🎓 Education
 
@@ -156,66 +129,40 @@ Mansoura University · 2020–2025
 
 ---
 
-\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+# 📊 05. GITHUB ANALYTICS
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KerolosNessim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KerolosNessim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=KerolosNessim\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Stats"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KerolosNessim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KerolosNessim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=KerolosNessim\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
+![GitHub Streak](https://streak-stats.demolab.com?user=KerolosNessim&theme=tokyonight&hide_border=true)
 
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=KerolosNessim&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=KerolosNessim\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=KerolosNessim&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=KerolosNessim\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Graph"/>
-
-\</div>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KerolosNessim&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
-\<h2 align="center">🧠 BEYOND THE CODE\</h2>
-
-\<div align="center">
+# 🧠 06. BEYOND THE CODE
 
 I don't just write code. I enjoy sharing knowledge and helping others grow.
 
-**Currently teaching React & Next.js at AMIT Learning**
+Currently teaching React & Next.js at **AMIT Learning**.
 
 Building learning experiences, explaining complex concepts, and helping aspiring developers become confident engineers.
 
-\<br/>
-
-\<img src="[https://img.shields.io/badge/BUILDING-AMIT%20FLEX%20LMS-312E81?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/BUILDING-AMIT%20FLEX%20LMS-312E81?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
-
-\</div>
+![AMIT Flex LMS](https://img.shields.io/badge/CURRENTLY_BUILDING-AMIT_FLEX_LMS-312E81?style=for-the-badge&logo=react)
 
 ---
 
-\<h2 align="center">🤝 LET'S BUILD SOMETHING GREAT\</h2>
-
-\<div align="center">
+# 🤝 07. LET'S CONNECT
 
 I'm always interested in interesting products, challenging projects, and meaningful collaborations.
 
-\<a href="mailto\:keronessim9\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://linkedin.com/in/kerolosnessim](https://linkedin.com/in/kerolosnessim)">
-\<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://kerolos-nessim.vercel.app](https://kerolos-nessim.vercel.app)">
-\<img src="[https://img.shields.io/badge/VISIT_MY_PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/VISIT_MY_PORTFOLIO-06B6D4?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
+[![Email](https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail)](mailto:keronessim9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kerolosnessim)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel)](https://kerolos-nessim.vercel.app)
 
-\<br/>\<br/>
-
-**"Great products come from great attention to detail."**
+> Great products come from great attention to detail.
 
 ☕ Built with curiosity, coffee, and lots of `console.log()`.
 
-\</div>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090F&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:312E81,100:09090F\&height=120\&section=footer)" width="100%"/>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090F&height=120&section=footer)
