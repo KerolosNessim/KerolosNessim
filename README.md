@@ -108,7 +108,7 @@ An educational experience designed to organize courses, educational content, and
 
 ### 03 — HAMZH
 
-![Hamzh](assets/project-2.svg)
+[![Hamzh](assets/project-2.svg)](https://hamzh.sa)
 
 **Digital Contracts Platform**
 
