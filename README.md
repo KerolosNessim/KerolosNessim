@@ -106,9 +106,9 @@ An educational experience designed to organize courses, educational content, and
 
 ---
 
-### 03 — HALA WA SAHLA
+### 03 — HAMZH
 
-![Hala Wa Sahla](assets/project-2.svg)
+![Hamzh](assets/project-2.svg)
 
 **Digital Contracts Platform**
 
@@ -116,6 +116,7 @@ A platform focused on domestic-worker contracts and related digital workflows.
 
 `React` `REST APIs`
 
+[Explore Project →](https://hamzh.sa)
 ---
 
 ### 04 — SEA TOURISM
